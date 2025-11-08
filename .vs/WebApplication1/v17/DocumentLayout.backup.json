@@ -1,0 +1,296 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\pages\\shared\\_notification.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\shared\\_notification.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\pages\\categories\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\categories\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\pages\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\pages\\categories\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\categories\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\pages\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\pages\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\pages\\categories\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\categories\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\pages\\categories\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\categories\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\pages\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\migrations\\20251107232915_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\migrations\\20251107232915_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|d:\\dev\\mvc\\tutorial\\razor pages\\webapplication1\\webapplication1\\webapplication1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D60BBBDA-630E-4CA1-A993-1D1F21FA7709}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\webapplication1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Notification.cshtml",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Shared\\_Notification.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Shared\\_Notification.cshtml",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Shared\\_Notification.cshtml*",
+              "RelativeToolTip": "WebApplication1\\Pages\\Shared\\_Notification.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T22:45:14.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Categories\\Delete.cshtml.cs",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Delete.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\Categories\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T22:31:35.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Categories\\Delete.cshtml",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwB8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T22:23:15.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Categories\\Edit.cshtml.cs",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Edit.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\Categories\\Edit.cshtml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T22:18:47.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Categories\\Edit.cshtml",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T21:55:14.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Categories\\Create.cshtml",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Create.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\Categories\\Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T21:26:45.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Shared\\_Layout.cshtml*",
+              "RelativeToolTip": "WebApplication1\\Pages\\Shared\\_Layout.cshtml*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T23:56:56.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Categories\\Create.cshtml.cs",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Create.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\Categories\\Create.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T21:28:21.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Categories\\Index.cshtml",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T23:46:57.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication1\\appsettings.json",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeToolTip": "WebApplication1\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-07T23:19:11.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:19:07.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Categories\\Index.cshtml.cs",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Pages\\Categories\\Index.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\Categories\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:49:59.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Category.cs",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Models\\Category.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Category.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAywBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:16:15.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20251107232915_initial.cs",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Migrations\\20251107232915_initial.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Migrations\\20251107232915_initial.cs",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Migrations\\20251107232915_initial.cs",
+              "RelativeToolTip": "WebApplication1\\Migrations\\20251107232915_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:29:15.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "WebApplication1\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:18:37.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WebApplication1.csproj",
+              "DocumentMoniker": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\WebApplication1.csproj",
+              "RelativeDocumentMoniker": "WebApplication1\\WebApplication1.csproj",
+              "ToolTip": "D:\\dev\\mvc\\tutorial\\razor pages\\WebApplication1\\WebApplication1\\WebApplication1.csproj",
+              "RelativeToolTip": "WebApplication1\\WebApplication1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-07T23:07:40.743Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
